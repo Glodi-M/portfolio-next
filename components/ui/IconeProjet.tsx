@@ -6,17 +6,25 @@ const dessins: Record<string, string> = {
     "scouts-alpha": "M60 16L10 104h100zM60 58l-20 46M60 58l20 46M60 16V6",
 };
 
-export default function IconeProjet({ slug }: { slug: string }) {
-    return (
-        <svg
-            aria-hidden="true"
-            viewBox="0 0 120 120"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth={9}
-            className="mx-auto my-8 size-32"
-        >
-            <path d={dessins[slug]} />
-        </svg>
-    );
+type IconeProjetProps = {
+  slug: string;
+  className?: string;
+};
+
+export default function IconeProjet({
+  slug,
+  className = "mx-auto my-8 size-32",
+}: IconeProjetProps) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 120 120"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={9}
+      className={className}
+    >
+      <path d={dessins[slug]} />
+    </svg>
+  );
 }
