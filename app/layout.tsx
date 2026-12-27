@@ -10,9 +10,20 @@ const bricolage = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Glodi Mietete | Développeur IAM et cybersécurité",
+  metadataBase: new URL("https://glodimietete.com"),
+  alternates: { canonical: "./" },
+  title: {
+    default: "Glodi Mietete | Développeur IAM et cybersécurité",
+    template: "%s | Glodi Mietete",
+  },
   description:
-    "Je construis les règles qui ouvrent ou ferment l'accès aux données.",
+    "Développeur spécialisé en IAM et cybersécurité. Je construis les règles qui ouvrent ou ferment l'accès aux données.",
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    siteName: "Glodi Mietete",
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
