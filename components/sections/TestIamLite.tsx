@@ -31,8 +31,13 @@ export default function TestIamLite() {
     return (
         <section
             id="iam-lite"
-            className={`relative isolate grid scroll-mt-16 gap-12 overflow-hidden px-page py-20 lg:grid-cols-2 ${refuse ? "fond-alerte text-white" : "bg-menthe text-nuit"}`}
+            className={`relative isolate grid scroll-mt-16 gap-12 overflow-hidden px-page py-20 bg-menthe transition-colors duration-400 motion-reduce:transition-none lg:grid-cols-2 ${refuse ? "text-white" : "text-nuit"}`}
         >
+            {/* Le fond rouge reste en place : seule son opacité change, pour le fondu */}
+            <div
+                aria-hidden="true"
+                className={`fond-alerte absolute inset-0 -z-20 transition-opacity duration-450 motion-reduce:transition-none ${refuse ? "opacity-100" : "opacity-0"}`}
+            />
             {refuse && (
                 <div key={essai} aria-hidden="true" className="pulsation absolute inset-0 -z-10" />
             )}
