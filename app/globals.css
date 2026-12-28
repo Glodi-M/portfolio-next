@@ -6,6 +6,7 @@
   --color-menthe: #64e8d2;
   --color-mauve: #c9bcff;
   --color-sapin: #007d6b;
+  --color-alerte: #d3102a;
   --font-sans: var(--font-bricolage);
 }
 
@@ -13,4 +14,50 @@
   background:
     linear-gradient(90deg, rgb(0 8 16 / 0.72), rgb(0 8 16 / 0.3) 60%, rgb(0 8 16 / 0.1)),
     #000 url("/images/fond.webp") center / cover;
+}
+
+.fond-alerte {
+  background:
+    radial-gradient(circle at 72% 50%, rgb(190 8 34 / 0.6), rgb(70 0 14 / 0.84) 55%, rgb(24 0 6 / 0.94)),
+    #000 url("/images/fond.webp") center / cover;
+}
+/* Démo iam-lite : la carte tremble et le rouge pulse à chaque refus */
+.pulsation {
+  opacity: 0;
+  background: radial-gradient(circle at 72% 50%, rgb(255 45 70 / 0.6), rgb(255 45 70 / 0) 65%);
+  animation: pulsation 1.3s ease-in-out 3;
+}
+
+.secousse {
+  animation: secousse 0.5s ease-out;
+}
+
+.ouverture {
+  animation: ouverture 0.4s ease-out;
+}
+
+@keyframes pulsation {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+@keyframes secousse {
+  0%, 100% { transform: none; }
+  15% { transform: translateX(-14px); }
+  35% { transform: translateX(11px); }
+  55% { transform: translateX(-7px); }
+  75% { transform: translateX(4px); }
+}
+
+@keyframes ouverture {
+  from { transform: translateY(24px) scale(0.97); }
+  to { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulsation,
+  .secousse,
+  .ouverture {
+    animation: none;
+  }
 }

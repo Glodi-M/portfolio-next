@@ -8,6 +8,7 @@ export const projets: Projet[] = [
     technologies: ["Next.js", "TypeScript", "MongoDB"],
     couleur: "nuit",
     github: "https://github.com/Glodi-M/iam-lite",
+    lien: "#iam-lite",
   },
   {
     slug: "audit-web",
