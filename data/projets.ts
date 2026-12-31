@@ -12,7 +12,7 @@ export const projets: Projet[] = [
   {
     slug: "audit-web",
     titre: "Audit web",
-    description: "Injection et falsification de requêtes.",
+    description: "Injections et falsification de requêtes.",
     technologies: ["Kali Linux", "Burp Suite"],
     couleur: "blanc",
   },
@@ -20,7 +20,7 @@ export const projets: Projet[] = [
     slug: "lab-active-directory",
     titre: "Lab Active Directory",
     description: "Domaine, groupes et stratégies GPO.",
-    technologies: ["Active Directory"],
+    technologies: ["Windows Server"],
     couleur: "mauve",
   },
   {

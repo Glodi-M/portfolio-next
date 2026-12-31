@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque } from "next/font/google";
+import Navbar from "@/components/layout/Navbar";
 
 import "./globals.css";
 
@@ -21,7 +22,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr" className={bricolage.variable}>
-      <body className="font-sans text-nuit">{children}</body>
+      <body className="font-sans text-nuit">
+        <Navbar />
+        {children}
+      </body>
     </html>
   );
 }
