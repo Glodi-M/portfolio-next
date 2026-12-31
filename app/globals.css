@@ -10,6 +10,11 @@
   --font-sans: var(--font-bricolage);
 }
 
+/* Marges gauche et droite communes à toutes les sections */
+@utility px-page {
+  padding-inline: clamp(20px, 5vw, 72px);
+}
+
 .fond-accueil {
   background:
     linear-gradient(90deg, rgb(0 8 16 / 0.72), rgb(0 8 16 / 0.3) 60%, rgb(0 8 16 / 0.1)),

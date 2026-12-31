@@ -3,7 +3,7 @@ import BadgeGlodi from "@/components/ui/BadgeGlodi";
 
 export default function Accueil() {
     return (
-        <header className="fond-accueil flex flex-col items-center gap-12 overflow-hidden px-[clamp(20px,5vw,72px)] pb-12 text-white lg:flex-row-reverse lg:items-start lg:justify-between">
+        <header className="fond-accueil flex flex-col items-center gap-12 overflow-hidden px-page pb-12 text-white lg:flex-row-reverse lg:items-start lg:justify-between">
             <BadgeGlodi />
 
             <div className="flex flex-col gap-[clamp(28px,4vw,56px)] pt-[clamp(40px,8vw,120px)] pb-[clamp(56px,6vw,88px)] lg:self-center">

@@ -5,7 +5,7 @@ export default function Parcours() {
     return (
         <section
             id="parcours"
-            className="scroll-mt-16 bg-mauve px-[clamp(20px,5vw,72px)] py-20"
+            className="scroll-mt-16 bg-mauve px-page py-20"
         >
             <TitreSection>Où j&apos;ai badgé</TitreSection>
 

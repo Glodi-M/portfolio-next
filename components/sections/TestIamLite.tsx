@@ -31,7 +31,7 @@ export default function TestIamLite() {
     return (
         <section
             id="iam-lite"
-            className={`relative isolate grid scroll-mt-16 gap-12 overflow-hidden px-[clamp(20px,5vw,72px)] py-20 lg:grid-cols-2 ${refuse ? "fond-alerte text-white" : "bg-menthe text-nuit"}`}
+            className={`relative isolate grid scroll-mt-16 gap-12 overflow-hidden px-page py-20 lg:grid-cols-2 ${refuse ? "fond-alerte text-white" : "bg-menthe text-nuit"}`}
         >
             {refuse && (
                 <div key={essai} aria-hidden="true" className="pulsation absolute inset-0 -z-10" />

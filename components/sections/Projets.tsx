@@ -6,7 +6,7 @@ export default function Projets() {
     return (
         <section
             id="projets"
-            className="relative -mt-12 scroll-mt-16 rounded-t-[3rem] bg-cyan-vif px-[clamp(20px,5vw,72px)] py-20"
+            className="relative -mt-12 scroll-mt-16 rounded-t-[3rem] bg-cyan-vif px-page py-20"
         >
             <TitreSection>Accès aux projets</TitreSection>
 
