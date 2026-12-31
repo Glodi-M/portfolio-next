@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-nuit: #011746;
+  --color-cyan-vif: #37bdd6;
+  --color-menthe: #64e8d2;
+  --color-mauve: #c9bcff;
+  --color-sapin: #007d6b;
+  --font-sans: var(--font-bricolage);
+}
+
+.fond-accueil {
+  background:
+    linear-gradient(90deg, rgb(0 8 16 / 0.72), rgb(0 8 16 / 0.3) 60%, rgb(0 8 16 / 0.1)),
+    #000 url("/images/fond.webp") center / cover;
+}
