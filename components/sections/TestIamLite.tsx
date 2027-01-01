@@ -99,7 +99,7 @@ export default function TestIamLite() {
                     </svg>
 
                     <div>
-                        <p className="text-7xl font-extrabold tracking-tighter lg:text-8xl">
+                        <p className="text-6xl font-extrabold tracking-tighter sm:text-7xl lg:text-8xl">
                             {refuse ? "Refusé." : "Entrez."}
                         </p>
                         <p className="mt-4 text-xl">{trouverRaison(redirection)}</p>
