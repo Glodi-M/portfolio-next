@@ -93,3 +93,12 @@
     animation: none;
   }
 }
+
+/* Navigation au clavier : un anneau blanc puis un anneau bleu nuit,
+   pour rester visible sur les fonds clairs comme sur les fonds sombres */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 0;
+  box-shadow: 0 0 0 6px var(--color-nuit);
+}

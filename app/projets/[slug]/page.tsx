@@ -52,7 +52,7 @@ export default async function PageProjet({ params }: PageProjetProps) {
                     >
                         Tous les projets
                     </Link>
-                    <h1 className="mt-7 text-[clamp(76px,12vw,172px)] leading-[0.9] font-extrabold tracking-[-0.06em]">
+                    <h1 className="mt-7 text-[clamp(64px,12vw,172px)] leading-[0.9] font-extrabold tracking-[-0.06em]">
                         {projet.titre}
                     </h1>
                     <p className="mt-7 max-w-2xl text-2xl">{projet.resume ?? projet.description}</p>

@@ -34,8 +34,16 @@ export default function RootLayout({
   return (
     <html lang="fr" className={bricolage.variable}>
       <body className="font-sans text-nuit">
+        <a
+          href="#contenu"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-white focus:px-6 focus:py-3 focus:font-bold"
+        >
+          Aller au contenu
+        </a>
         <Navbar />
-        {children}
+        <div id="contenu" tabIndex={-1} className="outline-none">
+          {children}
+        </div>
       </body>
     </html>
   );
