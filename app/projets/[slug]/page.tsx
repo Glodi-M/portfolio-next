@@ -22,7 +22,7 @@ export async function generateMetadata({
     const projet = projets.find((p) => p.slug === slug);
 
     return {
-        title: projet ? `${projet.titre} | Glodi Mietete` : "Projet introuvable",
+        title: projet?.titre ?? "Projet introuvable",
         description: projet?.resume ?? projet?.description,
     };
 }

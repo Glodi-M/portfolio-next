@@ -12,6 +12,15 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      {
+        source: "/projet-hetic-collab",
+        destination: "/#projets",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
