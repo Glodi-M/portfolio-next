@@ -4,8 +4,8 @@ export const experiences: Experience[] = [
   {
     entreprise: "Dcrypte",
     poste: "Développeur full-stack",
-    periode: "Juin 2026",
-    contrat: "Alternance",
+    periode: "Depuis juin 2026",
+    contrat: "Stage",
     description:
       "Nouvelles fonctionnalités, correction de bugs et expérience utilisateur du logiciel Dcrypte, à Paris.",
   },
