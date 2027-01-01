@@ -3,7 +3,7 @@ import BoutonBadge from "@/components/ui/BoutonBadge";
 
 export default function BadgeGlodi() {
     return (
-        <div className="flex w-72 shrink-0 origin-top rotate-4 flex-col items-center md:w-96 lg:mb-[clamp(24px,5vw,80px)]">
+        <div className="balancement flex w-72 shrink-0 origin-top rotate-4 flex-col items-center md:w-96 lg:mb-[clamp(24px,5vw,80px)]">
             {/* Le cordon */}
             <div className="h-24 w-11 bg-cyan-vif md:h-36" />
             <div className="h-8 w-18 rounded-t-lg bg-menthe" />

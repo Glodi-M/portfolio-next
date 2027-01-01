@@ -26,6 +26,31 @@
     radial-gradient(circle at 72% 50%, rgb(190 8 34 / 0.6), rgb(70 0 14 / 0.84) 55%, rgb(24 0 6 / 0.94)),
     #000 url("/images/fond.webp") center / cover;
 }
+
+/* Accueil : le badge se balance au chargement.
+   On anime `rotate` (et non `transform`) car rotate-4 utilise cette propriété. */
+.balancement {
+  animation: balancement 2.2s ease-in-out;
+}
+
+@keyframes balancement {
+  0% { rotate: -9deg; }
+  30% { rotate: 11deg; }
+  60% { rotate: 1deg; }
+  80% { rotate: 6deg; }
+  100% { rotate: 4deg; }
+}
+
+/* Accueil : les carrés flottent en fond */
+.cube {
+  animation: flotter 10s ease-in-out infinite alternate;
+}
+
+@keyframes flotter {
+  from { transform: translateY(30px) rotate(0deg); opacity: 0.2; }
+  to { transform: translateY(-50px) rotate(90deg); opacity: 0.9; }
+}
+
 /* Démo iam-lite : la carte tremble et le rouge pulse à chaque refus */
 .pulsation {
   opacity: 0;
@@ -60,6 +85,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .balancement,
+  .cube,
   .pulsation,
   .secousse,
   .ouverture {
