@@ -84,6 +84,54 @@
   to { transform: none; }
 }
 
+/* Accueil : le badge est lu, puis la porte se ferme et s'ouvre sur les projets */
+.lecteur {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  z-index: 1;
+  height: 6px;
+  background: var(--color-menthe);
+  box-shadow: 0 0 28px 10px var(--color-menthe);
+  animation: lecteur 0.8s ease-in-out both;
+}
+
+@keyframes lecteur {
+  from { top: 0; }
+  to { top: 100%; }
+}
+
+.porte-gauche {
+  animation: porte-gauche 1.8s both;
+}
+
+.porte-droite {
+  animation: porte-droite 1.8s both;
+}
+
+.porte-texte {
+  animation: porte-texte 1.8s both;
+}
+
+/* Fermée de 30 % à 60 % : la page se déplace à ce moment-là */
+@keyframes porte-gauche {
+  0% { transform: translateX(-101%); animation-timing-function: ease-in; }
+  30%, 60% { transform: none; animation-timing-function: ease-in-out; }
+  100% { transform: translateX(-101%); }
+}
+
+@keyframes porte-droite {
+  0% { transform: translateX(101%); animation-timing-function: ease-in; }
+  30%, 60% { transform: none; animation-timing-function: ease-in-out; }
+  100% { transform: translateX(101%); }
+}
+
+@keyframes porte-texte {
+  0%, 28% { opacity: 0; }
+  34%, 56% { opacity: 1; }
+  62%, 100% { opacity: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .balancement,
   .cube,

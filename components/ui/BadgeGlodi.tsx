@@ -9,7 +9,7 @@ export default function BadgeGlodi() {
             <div className="h-8 w-18 rounded-t-lg bg-menthe" />
 
             {/* La carte */}
-            <div className="w-full rounded-3xl bg-white p-4 sm:p-6 text-nuit shadow-2xl">
+            <div className="relative w-full overflow-hidden rounded-3xl bg-white p-4 sm:p-6 text-nuit shadow-2xl">
                 <div className="mx-auto mb-4 h-4 w-20 rounded-full bg-cyan-vif" />
 
                 <Image
